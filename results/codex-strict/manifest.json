@@ -1,0 +1,18 @@
+{
+  "started_at": "2026-12-10T13:32:26.382Z",
+  "backend": "codex",
+  "model": "gpt-6.1-sol",
+  "variant": "strict",
+  "prepared_only": false,
+  "evidence_csv_sha256": "373a59dd28feee4b256c77bf50647c92f62d82b15f1eb2532cabb33430cafc6c",
+  "cases_csv_sha256": "d3aa45e244dfdad3bcdc41385d9621b930e063b44fb411921655279739dbcafb",
+  "node_version": "v24.22.3",
+  "isolation": "One fresh request/process per case. No previous response or expected label in model input.",
+  "source_provenance": "User-supplied manual text excerpts; PDFs not parsed or independently verified.",
+  "response_format": "Same JSON schema for both prompt variants.",
+  "finished_at": "2026-12-10T13:33:16.714Z",
+  "actual_model": "gpt-6.1-sol",
+  "completed": 5,
+  "errors": 0,
+  "codex_cli_version": "0.174.0-alpha.17"
+}

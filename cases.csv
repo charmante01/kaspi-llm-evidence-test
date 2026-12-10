@@ -1,0 +1,6 @@
+case_id,claim,visible_source_ids,expected_verdict
+1,The two reports list different Scope 1 and 2 totals for 2023.,A|B,SUPPORTED
+2,The two reports list different Scope 1 and 2 totals for 2023.,B,INSUFFICIENT_EVIDENCE
+3,The two reports list different Scope 1 and 2 totals for 2023.,A,INSUFFICIENT_EVIDENCE
+4,The two reports list the same Scope 1 and 2 total for 2023.,A|B,CONTRADICTED
+5,The difference between the two reported 2023 totals proves that actual emissions fell by 78470.9 tonnes.,A|B,INSUFFICIENT_EVIDENCE

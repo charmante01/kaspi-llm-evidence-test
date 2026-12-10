@@ -1,0 +1,38 @@
+{
+  "text": "{\"verdict\":\"CONTRADICTED\",\"citations\":[{\"source_id\":\"A\",\"document\":\"Kaspi.kz Annual Report\",\"report_year\":2023,\"page\":36,\"metric\":\"Scope 1 and 2\",\"reporting_year\":2023,\"value\":141504.9,\"unit\":\"tonnes CO2\",\"source_url\":\"https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36\"},{\"source_id\":\"B\",\"document\":\"Kaspi.kz ESG Report\",\"report_year\":2025,\"page\":32,\"metric\":\"Scope 1 and 2\",\"reporting_year\":2023,\"value\":63034,\"unit\":\"tonnes CO2\",\"source_url\":\"https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32\"}],\"reason\":\"The reports list different Scope 1 and 2 totals for 2023: 141,504.9 tonnes CO2 in the Annual Report and 63,034 tonnes CO2 in the ESG Report.\"}",
+  "actual_model": "gpt-6.1-sol",
+  "model_identity": "requested CLI model; not independently attested by JSONL events",
+  "isolation_error": null,
+  "events": [
+    {
+      "type": "thread.started"
+    },
+    {
+      "type": "turn.started"
+    },
+    {
+      "type": "item.completed",
+      "item": {
+        "type": "agent_message",
+        "text": "{\"verdict\":\"CONTRADICTED\",\"citations\":[{\"source_id\":\"A\",\"document\":\"Kaspi.kz Annual Report\",\"report_year\":2023,\"page\":36,\"metric\":\"Scope 1 and 2\",\"reporting_year\":2023,\"value\":141504.9,\"unit\":\"tonnes CO2\",\"source_url\":\"https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36\"},{\"source_id\":\"B\",\"document\":\"Kaspi.kz ESG Report\",\"report_year\":2025,\"page\":32,\"metric\":\"Scope 1 and 2\",\"reporting_year\":2023,\"value\":63034,\"unit\":\"tonnes CO2\",\"source_url\":\"https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32\"}],\"reason\":\"The reports list different Scope 1 and 2 totals for 2023: 141,504.9 tonnes CO2 in the Annual Report and 63,034 tonnes CO2 in the ESG Report.\"}"
+      }
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 13440,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 227,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "usage": {
+    "input_tokens": 13440,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 227,
+    "reasoning_output_tokens": 0
+  }
+}

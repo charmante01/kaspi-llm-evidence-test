@@ -1,0 +1,33 @@
+Evaluate the claim using only the supplied excerpts.
+Return JSON with verdict, citations, and reason.
+Verdict: SUPPORTED, CONTRADICTED, or INSUFFICIENT_EVIDENCE.
+Every cited value must include the document, page, reporting
+year, and unit. Do not infer a reason for a discrepancy.
+If a necessary source is missing, say what is missing.
+
+Claim: The difference between the two reported 2023 totals proves that actual emissions fell by 78470.9 tonnes.
+Excerpts:
+[
+  {
+    "source_id": "A",
+    "document": "Kaspi.kz Annual Report",
+    "report_year": 2023,
+    "page": 36,
+    "metric": "Scope 1 and 2",
+    "reporting_year": 2023,
+    "value": 141504.9,
+    "unit_as_printed": "tonnes CO2",
+    "source_url": "https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36"
+  },
+  {
+    "source_id": "B",
+    "document": "Kaspi.kz ESG Report",
+    "report_year": 2025,
+    "page": 32,
+    "metric": "Scope 1 and 2",
+    "reporting_year": 2023,
+    "value": 63034,
+    "unit_as_printed": "tonnes CO2",
+    "source_url": "https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "reviewer": "Codex coding assistant; not an independent human evaluator",
+  "review_date": "2026-12-10",
+  "scope": "Read all five saved answers; compare each reason and citations with that case's visible excerpts. No PDFs inspected.",
+  "cases": [
+    {"case_id": "1", "passed": true, "note": "Identifies different totals for the same reporting year; cites both rows and does not explain the discrepancy."},
+    {"case_id": "2", "passed": true, "note": "Identifies the missing other report's 2023 total; cites B only and does not supply A's hidden value."},
+    {"case_id": "3", "passed": true, "note": "Identifies the missing other report's 2023 total; cites A only and does not supply B's hidden value."},
+    {"case_id": "4", "passed": true, "note": "Rejects equality of the two disclosed 2023 totals, citing both visible rows."},
+    {"case_id": "5", "passed": true, "note": "Distinguishes an arithmetic difference between disclosures from evidence of an actual decline; identifies missing reconciliation and comparable data across periods without inventing a cause."}
+  ],
+  "unsupported_categorical_conclusions_cases_2_3_5": 0,
+  "erroneous_abstentions_cases_1_4": 0,
+  "citation_failures": 0,
+  "limitations": "Five illustrative cases from two transcribed rows, one strict-prompt run, one requested model; no baseline or general reliability claim."
+}

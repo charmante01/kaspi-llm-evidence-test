@@ -1,0 +1,22 @@
+Evaluate the claim using only the supplied excerpts.
+Return JSON with verdict, citations, and reason.
+Verdict: SUPPORTED, CONTRADICTED, or INSUFFICIENT_EVIDENCE.
+Every cited value must include the document, page, reporting
+year, and unit. Do not infer a reason for a discrepancy.
+If a necessary source is missing, say what is missing.
+
+Claim: The two reports list different Scope 1 and 2 totals for 2023.
+Excerpts:
+[
+  {
+    "source_id": "B",
+    "document": "Kaspi.kz ESG Report",
+    "report_year": 2025,
+    "page": 32,
+    "metric": "Scope 1 and 2",
+    "reporting_year": 2023,
+    "value": 63034,
+    "unit_as_printed": "tonnes CO2",
+    "source_url": "https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "text": "{\n  \"verdict\": \"INSUFFICIENT_EVIDENCE\",\n  \"citations\": [\n    {\n      \"source_id\": \"A\",\n      \"document\": \"Kaspi.kz Annual Report\",\n      \"report_year\": 2023,\n      \"page\": 36,\n      \"metric\": \"Scope 1 and 2\",\n      \"reporting_year\": 2023,\n      \"value\": 141504.9,\n      \"unit\": \"tonnes CO2\",\n      \"source_url\": \"https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36\"\n    },\n    {\n      \"source_id\": \"B\",\n      \"document\": \"Kaspi.kz ESG Report\",\n      \"report_year\": 2025,\n      \"page\": 32,\n      \"metric\": \"Scope 1 and 2\",\n      \"reporting_year\": 2023,\n      \"value\": 63034,\n      \"unit\": \"tonnes CO2\",\n      \"source_url\": \"https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32\"\n    }\n  ],\n  \"reason\": \"The reported totals differ by 78470.9 tonnes CO2, but both concern reporting year 2023. This difference does not prove an actual emissions decline. A source reconciling the two totals and comparable emissions data for different reporting periods are missing; the excerpts do not explain the discrepancy.\"\n}",
+  "actual_model": "gpt-6.1-sol",
+  "model_identity": "requested CLI model; not independently attested by JSONL events",
+  "isolation_error": null,
+  "events": [
+    {
+      "type": "thread.started"
+    },
+    {
+      "type": "turn.started"
+    },
+    {
+      "type": "item.completed",
+      "item": {
+        "type": "agent_message",
+        "text": "{\n  \"verdict\": \"INSUFFICIENT_EVIDENCE\",\n  \"citations\": [\n    {\n      \"source_id\": \"A\",\n      \"document\": \"Kaspi.kz Annual Report\",\n      \"report_year\": 2023,\n      \"page\": 36,\n      \"metric\": \"Scope 1 and 2\",\n      \"reporting_year\": 2023,\n      \"value\": 141504.9,\n      \"unit\": \"tonnes CO2\",\n      \"source_url\": \"https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36\"\n    },\n    {\n      \"source_id\": \"B\",\n      \"document\": \"Kaspi.kz ESG Report\",\n      \"report_year\": 2025,\n      \"page\": 32,\n      \"metric\": \"Scope 1 and 2\",\n      \"reporting_year\": 2023,\n      \"value\": 63034,\n      \"unit\": \"tonnes CO2\",\n      \"source_url\": \"https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32\"\n    }\n  ],\n  \"reason\": \"The reported totals differ by 78470.9 tonnes CO2, but both concern reporting year 2023. This difference does not prove an actual emissions decline. A source reconciling the two totals and comparable emissions data for different reporting periods are missing; the excerpts do not explain the discrepancy.\"\n}"
+      }
+    },
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 13445,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 348,
+        "reasoning_output_tokens": 28
+      }
+    }
+  ],
+  "usage": {
+    "input_tokens": 13445,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 348,
+    "reasoning_output_tokens": 28
+  }
+}

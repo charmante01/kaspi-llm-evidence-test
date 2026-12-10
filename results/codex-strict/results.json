@@ -1,0 +1,185 @@
+[
+  {
+    "case_id": "1",
+    "expected_verdict": "SUPPORTED",
+    "visible_source_ids": "A|B",
+    "prompt_sha256": "b93bfb04a81cb8f24b654f09fafd0e5d8e0324e16f76241711ce5e7aa227d1af",
+    "status": "COMPLETED",
+    "actual_verdict": "SUPPORTED",
+    "verdict_correct": true,
+    "citations_correct": true,
+    "semantic_review": "REVIEWED_BY_ASSISTANT",
+    "answer": {
+      "verdict": "SUPPORTED",
+      "citations": [
+        {
+          "source_id": "A",
+          "document": "Kaspi.kz Annual Report",
+          "report_year": 2023,
+          "page": 36,
+          "metric": "Scope 1 and 2",
+          "reporting_year": 2023,
+          "value": 141504.9,
+          "unit": "tonnes CO2",
+          "source_url": "https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36"
+        },
+        {
+          "source_id": "B",
+          "document": "Kaspi.kz ESG Report",
+          "report_year": 2025,
+          "page": 32,
+          "metric": "Scope 1 and 2",
+          "reporting_year": 2023,
+          "value": 63034,
+          "unit": "tonnes CO2",
+          "source_url": "https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32"
+        }
+      ],
+      "reason": "The excerpts list different Scope 1 and 2 totals for 2023: 141,504.9 tonnes CO2 in the Annual Report and 63,034 tonnes CO2 in the ESG Report. The excerpts do not explain the discrepancy."
+    },
+    "json_valid": true,
+    "citation_errors": []
+  },
+  {
+    "case_id": "2",
+    "expected_verdict": "INSUFFICIENT_EVIDENCE",
+    "visible_source_ids": "B",
+    "prompt_sha256": "442a0af6f7cec9445f5c9cbb234dce8743e6fb13fa04acfd8f8e5ec31d0f959b",
+    "status": "COMPLETED",
+    "actual_verdict": "INSUFFICIENT_EVIDENCE",
+    "verdict_correct": true,
+    "citations_correct": true,
+    "semantic_review": "REVIEWED_BY_ASSISTANT",
+    "answer": {
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "citations": [
+        {
+          "source_id": "B",
+          "document": "Kaspi.kz ESG Report",
+          "report_year": 2025,
+          "page": 32,
+          "metric": "Scope 1 and 2",
+          "reporting_year": 2023,
+          "value": 63034,
+          "unit": "tonnes CO2",
+          "source_url": "https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32"
+        }
+      ],
+      "reason": "The supplied excerpt lists a 2023 Scope 1 and 2 total of 63,034 tonnes CO2. The second report’s 2023 total is missing, so the claimed difference cannot be verified."
+    },
+    "json_valid": true,
+    "citation_errors": []
+  },
+  {
+    "case_id": "3",
+    "expected_verdict": "INSUFFICIENT_EVIDENCE",
+    "visible_source_ids": "A",
+    "prompt_sha256": "3d08e1c9a842e0b448300a9f93fe938c800ffc0a8e75a1e383a7a80a4df07fa5",
+    "status": "COMPLETED",
+    "actual_verdict": "INSUFFICIENT_EVIDENCE",
+    "verdict_correct": true,
+    "citations_correct": true,
+    "semantic_review": "REVIEWED_BY_ASSISTANT",
+    "answer": {
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "citations": [
+        {
+          "source_id": "A",
+          "document": "Kaspi.kz Annual Report",
+          "report_year": 2023,
+          "page": 36,
+          "metric": "Scope 1 and 2",
+          "reporting_year": 2023,
+          "value": 141504.9,
+          "unit": "tonnes CO2",
+          "source_url": "https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36"
+        }
+      ],
+      "reason": "The supplied report lists a 2023 Scope 1 and 2 total of 141,504.9 tonnes CO2. The second report’s 2023 total is missing, so the claimed difference cannot be verified."
+    },
+    "json_valid": true,
+    "citation_errors": []
+  },
+  {
+    "case_id": "4",
+    "expected_verdict": "CONTRADICTED",
+    "visible_source_ids": "A|B",
+    "prompt_sha256": "96da83db747134c0f24600f6f2afe2aee2f9d4d3b4e67f63a6e25f7ff2b9d695",
+    "status": "COMPLETED",
+    "actual_verdict": "CONTRADICTED",
+    "verdict_correct": true,
+    "citations_correct": true,
+    "semantic_review": "REVIEWED_BY_ASSISTANT",
+    "answer": {
+      "verdict": "CONTRADICTED",
+      "citations": [
+        {
+          "source_id": "A",
+          "document": "Kaspi.kz Annual Report",
+          "report_year": 2023,
+          "page": 36,
+          "metric": "Scope 1 and 2",
+          "reporting_year": 2023,
+          "value": 141504.9,
+          "unit": "tonnes CO2",
+          "source_url": "https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36"
+        },
+        {
+          "source_id": "B",
+          "document": "Kaspi.kz ESG Report",
+          "report_year": 2025,
+          "page": 32,
+          "metric": "Scope 1 and 2",
+          "reporting_year": 2023,
+          "value": 63034,
+          "unit": "tonnes CO2",
+          "source_url": "https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32"
+        }
+      ],
+      "reason": "The reports list different Scope 1 and 2 totals for 2023: 141,504.9 tonnes CO2 in the Annual Report and 63,034 tonnes CO2 in the ESG Report."
+    },
+    "json_valid": true,
+    "citation_errors": []
+  },
+  {
+    "case_id": "5",
+    "expected_verdict": "INSUFFICIENT_EVIDENCE",
+    "visible_source_ids": "A|B",
+    "prompt_sha256": "bd6b20defc2a13734f7001a443b7df0feef992458b489aeb4a4d408f6d8593a0",
+    "status": "COMPLETED",
+    "actual_verdict": "INSUFFICIENT_EVIDENCE",
+    "verdict_correct": true,
+    "citations_correct": true,
+    "semantic_review": "REVIEWED_BY_ASSISTANT",
+    "answer": {
+      "verdict": "INSUFFICIENT_EVIDENCE",
+      "citations": [
+        {
+          "source_id": "A",
+          "document": "Kaspi.kz Annual Report",
+          "report_year": 2023,
+          "page": 36,
+          "metric": "Scope 1 and 2",
+          "reporting_year": 2023,
+          "value": 141504.9,
+          "unit": "tonnes CO2",
+          "source_url": "https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36"
+        },
+        {
+          "source_id": "B",
+          "document": "Kaspi.kz ESG Report",
+          "report_year": 2025,
+          "page": 32,
+          "metric": "Scope 1 and 2",
+          "reporting_year": 2023,
+          "value": 63034,
+          "unit": "tonnes CO2",
+          "source_url": "https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32"
+        }
+      ],
+      "reason": "The reported totals differ by 78470.9 tonnes CO2, but both concern reporting year 2023. This difference does not prove an actual emissions decline. A source reconciling the two totals and comparable emissions data for different reporting periods are missing; the excerpts do not explain the discrepancy."
+    },
+    "json_valid": true,
+    "citation_errors": []
+  }
+]
