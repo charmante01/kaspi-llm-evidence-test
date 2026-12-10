@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules/
+*.pdf
+/prepared/
+/results/codex-probe/
+/results/codex-network-check/
+/results/codex-isolation-check/
