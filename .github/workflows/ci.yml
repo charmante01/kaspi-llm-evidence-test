@@ -1,21 +1,24 @@
-name: CI
-
+name: Offline evaluation
 on:
   push:
     branches: [main]
   pull_request:
-
+permissions:
+  contents: read
 jobs:
-  test:
+  replay:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [22, 24]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-      - name: Syntax check
-        run: npm run check
-      - name: Run test suite
-        run: node test.mjs
-      - name: Smoke test prompt preparation
-        run: node run.mjs --prepare --out "${{ runner.temp }}/prepared-prompts"
+          node-version: ${{ matrix.node }}
+      - run: npm run check
+      - run: npm test
+      - run: node run.mjs --prepare --out prepared/pilot
+      - run: node run.mjs --suite extended --variant both --prepare --out prepared/ci
+      - run: node report.mjs
+      - run: git diff --exit-code -- reports

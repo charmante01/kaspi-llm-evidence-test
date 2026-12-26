@@ -1,0 +1,2 @@
+id,suite,attempted,scored,ERROR,INVALID_JSON,INVALID_SCHEMA,coverage,correct,accuracy,macro_f1,unsupported_conclusion_rate,erroneous_abstention_rate,citation_correctness,citation_completeness,removal_consistency
+1 · codex / gpt-6.1-sol / strict,original,5,5,0,0,0,1,5,1,1,0,0,1,1,1

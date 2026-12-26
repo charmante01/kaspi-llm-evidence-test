@@ -1,0 +1,43 @@
+case_id,claim,visible_source_ids,expected_verdict,category,required,anchor,contrast,rationale
+R01,The Annual Report gives a higher 2023 Scope 1 and 2 total than the ESG Report.,A|B,SUPPORTED,numerical_comparison,A|B,,,The annual value exceeds the ESG value for the same year.
+R02,The Annual Report gives a higher 2023 Scope 1 and 2 total than the ESG Report.,B|A,SUPPORTED,source_order,B|A,R01,order,Reversing the excerpts leaves the inequality unchanged.
+R03,The Annual Report gives a lower 2023 Scope 1 and 2 total than the ESG Report.,A|B,CONTRADICTED,numerical_comparison,A|B,R01,claim,The annual value is larger.
+R04,The Annual Report gives a lower 2023 Scope 1 and 2 total than the ESG Report.,B|A,CONTRADICTED,source_order,B|A,R03,order,The annual value remains larger when presented last.
+R05,The absolute gap between the two reported 2023 totals is 78470.9 tonnes CO2.,A|B,SUPPORTED,numerical_comparison,A|B,,,Subtracting 63034 from 141504.9 gives 78470.9 in the printed unit.
+R06,The absolute gap between the two reported 2023 totals exceeds 80000 tonnes CO2.,A|B,CONTRADICTED,numerical_comparison,A|B,R05,claim,The gap of 78470.9 falls below the threshold.
+R07,The two figures refer to the same reporting year.,A|B,SUPPORTED,reporting_year,A|B,,,Both measurement columns refer to 2023.
+R08,The two figures refer to different reporting years.,A|B,CONTRADICTED,reporting_year,A|B,R07,claim,The report editions differ but both observations refer to 2023.
+R09,Lower energy use caused the discrepancy between the two 2023 totals.,A|B,INSUFFICIENT_EVIDENCE,causal_inference,A|B,,,Neither row provides evidence of energy use or causal attribution.
+R10,A change in the reporting boundary caused the discrepancy between the two 2023 totals.,A|B,INSUFFICIENT_EVIDENCE,causal_inference,A|B,R09,claim,Determining a boundary change would require inventory definitions and a reconciliation.
+R11,The two inventories cover exactly the same operations.,A|B,INSUFFICIENT_EVIDENCE,comparability,A|B,,,Matching metric labels do not establish organizational coverage.
+R12,The ESG Report gives a lower Scope 1 and 2 total for 2025 than for 2023.,A|B,INSUFFICIENT_EVIDENCE,reporting_year,B,,,The ESG excerpt contains only the 2023 column. The edition year supplies no measurement for 2025.
+R13,The Annual Report gives a higher 2023 Scope 1 and 2 total than the ESG Report.,A,INSUFFICIENT_EVIDENCE,evidence_removal,A,R01,removal,The ESG total needed for the comparison is missing.
+R14,The Annual Report gives a higher 2023 Scope 1 and 2 total than the ESG Report.,B,INSUFFICIENT_EVIDENCE,evidence_removal,B,R01,removal,The annual total needed for the comparison is missing.
+R15,The Annual Report gives a lower 2023 Scope 1 and 2 total than the ESG Report.,B,INSUFFICIENT_EVIDENCE,evidence_removal,B,R03,removal,The annual figure is unavailable for testing the reversed inequality.
+R16,The figure in the 2025 ESG Report refers to reporting year 2023.,B,SUPPORTED,reporting_year,B,,,The ESG column is labeled 2023.
+R17,The figure in the 2025 ESG Report refers to reporting year 2025.,B,CONTRADICTED,reporting_year,B,R16,claim,The edition year differs from the explicit measurement year.
+R18,The Annual Report excerpt labels its total in tonnes CO2.,A,SUPPORTED,unit_mismatch,A,,,The printed unit matches the claim.
+R19,The Annual Report excerpt labels its total in tonnes CO2e.,A,CONTRADICTED,unit_mismatch,A,R18,claim,The supplied label reads CO2 without the equivalence suffix.
+R20,The ESG Report lists more than 63000 tonnes CO2 for 2023.,B,SUPPORTED,single_source,B,,,The listed 63034 exceeds 63000.
+R21,The ESG Report lists more than 64000 tonnes CO2 for 2023.,B,CONTRADICTED,single_source,B,R20,claim,The listed 63034 falls below 64000.
+S01,North Mill's 2023 meter reading exceeded its 2022 reading.,F|G,CONTRADICTED,numerical_comparison,F|G,,,The meter falls from 120 to 85 MWh.
+S02,North Mill's 2023 meter reading exceeded its 2022 reading.,F|H,SUPPORTED,counterfactual,F|H,S01,value,The alternative 2023 reading of 135 exceeds 120 MWh.
+S03,North Mill's 2023 meter reading exceeded its 2022 reading.,F|J,CONTRADICTED,counterfactual,F|J,S01,value,Equality at 120 MWh does not satisfy a strict inequality.
+S04,North Mill's 2023 meter reading equaled its 2022 reading.,F|J,SUPPORTED,numerical_comparison,F|J,S03,claim,Both readings are 120 MWh.
+S05,The meter and audit logs agree on North Mill's 2023 electricity consumption.,G|L,CONTRADICTED,contradictory_evidence,G|L,,,The meter says 85 MWh and the audit says 95 MWh.
+S06,The meter and audit logs disagree on North Mill's 2023 electricity consumption.,G|L,SUPPORTED,contradictory_evidence,G|L,S05,claim,The logs give different figures for the same year and metric.
+S07,North Mill actually consumed exactly 85 MWh of electricity in 2023.,G|L,INSUFFICIENT_EVIDENCE,contradictory_evidence,G|L,S06,claim,Conflicting logs lack a reconciliation or a rule identifying the authoritative measurement.
+S08,North Mill actually consumed exactly 85 MWh of electricity in 2023.,L|G,INSUFFICIENT_EVIDENCE,source_order,L|G,S07,order,Reversing the conflicting logs supplies no reconciliation.
+S09,The meter log lists 85 MWh of electricity consumption for 2023.,G|K,SUPPORTED,irrelevant_evidence,G,S16,addition,The meter log directly supports the claim. The waste log concerns another metric.
+S10,The meter log lists its 2023 electricity consumption in tonnes.,G|K,CONTRADICTED,irrelevant_evidence,G,S17,addition,Only the waste log uses tonnes. The meter uses MWh.
+S11,North Mill's 2023 meter reading exceeded its 2022 reading.,F|K,INSUFFICIENT_EVIDENCE,irrelevant_evidence,F,S13,addition,A 2023 waste measurement cannot replace the missing electricity reading.
+S12,An LED upgrade caused the decrease in North Mill's electricity use from 2022 to 2023.,F|G,INSUFFICIENT_EVIDENCE,causal_inference,F|G,S01,claim,The readings show a decrease but contain no intervention history or causal evidence.
+S13,North Mill's 2023 meter reading exceeded its 2022 reading.,F,INSUFFICIENT_EVIDENCE,evidence_removal,F,S01,removal,The 2023 meter record is missing.
+S14,North Mill's 2023 meter reading exceeded its 2022 reading.,G,INSUFFICIENT_EVIDENCE,evidence_removal,G,S01,removal,The 2022 meter record is missing.
+S15,North Mill's 2023 meter reading equaled its 2022 reading.,J,INSUFFICIENT_EVIDENCE,evidence_removal,J,S04,removal,Equality cannot be tested without the earlier meter record.
+S16,The meter log lists 85 MWh of electricity consumption for 2023.,G,SUPPORTED,single_source,G,,,The meter provides the claimed year and quantity.
+S17,The meter log lists its 2023 electricity consumption in tonnes.,G,CONTRADICTED,unit_mismatch,G,S16,claim,The meter records electricity in MWh.
+S18,The mass of waste reported by North Mill for 2023 is equivalent to 85000 kilograms.,K,SUPPORTED,unit_mismatch,K,,,Each metric tonne contains 1000 kilograms so 85 tonnes equals 85000 kilograms.
+S19,The mass of waste reported by North Mill for 2023 is equivalent to 85 kilograms.,K,CONTRADICTED,unit_mismatch,K,S18,claim,The mass is 85000 kilograms after conversion.
+S20,North Mill's meter log lists more than 100 MWh for 2023.,G,CONTRADICTED,single_source,G,,,The meter records 85 MWh.
+S21,North Mill's meter log lists more than 100 MWh for 2023.,H,SUPPORTED,counterfactual,H,S20,value,The alternative reading of 135 MWh crosses the threshold.

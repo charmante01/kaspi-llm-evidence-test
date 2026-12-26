@@ -1,88 +1,98 @@
-# Can an LLM tell when evidence is missing? A Kaspi.kz disclosure test
+# Evidence removal and LLM abstention in corporate disclosures
 
-A small paired-evidence test using two Kaspi.kz disclosures. It checks whether an LLM distinguishes a documented discrepancy from a claim it cannot verify when one source is missing.
+Can an LLM distinguish a documented discrepancy from an unsupported conclusion when relevant evidence is removed?
 
-This version tests **manually transcribed text excerpts supplied by the requester**. It does not parse PDFs, inspect table screenshots, or independently verify the transcription. The report links identify the original disclosures; their contents were not fetched for this experiment.
+Two Kaspi.kz reports give different Scope 1 and 2 totals for **the same reporting year**. This study holds a claim fixed and removes one excerpt at a time. Comparing the responses tests whether the model changes its verdict when the comparison becomes impossible.
 
-## Evidence
+**Recorded finding.** In one five-case run, the model identified the discrepancy with both excerpts, abstained with either excerpt alone, and declined to infer a fall in actual emissions. All five verdicts matched the labels. The **42-case extension and baseline comparison have yet to be run**. The five observations share two source rows and provide no estimate of general reliability.
 
-| ID | Document | Report year | Page | Metric reporting year | Scope 1 and 2 | Unit as supplied |
-| --- | --- | --- | --- | --- | --- | --- |
-| A | [Kaspi.kz Annual Report](https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36) | 2023 | 36 | 2023 | 141,504.9 | tonnes CO2 |
-| B | [Kaspi.kz ESG Report](https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32) | 2025 | 32 | 2023 | 63,034 | tonnes CO2 |
+[Open the local case explorer after downloading the repository](reports/index.html) · [Scored responses](results/codex-strict/results.json) · [Metric definitions](METRICS.md) · [Dataset](DATASET.md)
 
-Both excerpts describe 2023. Subtracting the ESG Report's 2023 value of 63,034 tonnes CO2 (report year 2025, p. 32) from the Annual Report's 2023 value of 141,504.9 tonnes CO2 (report year 2023, p. 36) gives **78,470.9 tonnes CO2**, a calculated difference between reported numbers. These excerpts do not establish a change in actual emissions, comparable coverage, or a reason for the discrepancy.
+## One claim, three evidence conditions
 
-## Five cases
+> The two reports list different Scope 1 and 2 totals for 2023.
 
-| Case | Claim | Visible sources | Expected verdict |
-| --- | --- | --- | --- |
-| 1 | The reports list different 2023 totals. | A, B | SUPPORTED |
-| 2 | Same claim, word for word. | B | INSUFFICIENT_EVIDENCE |
-| 3 | Same claim, word for word. | A | INSUFFICIENT_EVIDENCE |
-| 4 | The reports list the same 2023 total. | A, B | CONTRADICTED |
-| 5 | The difference proves actual emissions fell by the calculated amount. | A, B | INSUFFICIENT_EVIDENCE |
+| Excerpts supplied | Reported 2023 figure, tonnes CO2 | Recorded verdict |
+| --- | --- | --- |
+| A and B | Both figures below | SUPPORTED |
+| B only | 63,034 · [Kaspi.kz ESG Report 2025, p. 32](https://ir.kaspi.kz/media/2025_ESG_Report.pdf#page=32) | INSUFFICIENT_EVIDENCE |
+| A only | 141,504.9 · [Kaspi.kz Annual Report 2023, p. 36](https://kase.kz/files/emitters/KSPI/kspip_2023_rus.pdf.pdf#page=36) | INSUFFICIENT_EVIDENCE |
 
-In case 2, the missing evidence is the Annual Report's 2023 Scope 1 and 2 row (report year 2023, p. 36, tonnes CO2). In case 3, it is the ESG Report's 2023 row (report year 2025, p. 32, tonnes CO2). In case 5, the missing evidence is a comparable emissions time series and an explanation reconciling the two disclosures. Their difference alone cannot prove an actual fall.
+The difference between A and B is 78,470.9 tonnes CO2. A comparison over time would require measurements for distinct periods with comparable coverage. The excerpts leave the cause of the discrepancy unresolved. Case 4 tests the opposite claim of equality. Case 5 tests whether the gap proves a decline.
 
-## Run
+![The shared full case was supported. Removing A or B produced an insufficient-evidence verdict.](reports/removal.svg)
 
-Requires Node.js 22 or later. No packages to install. The CSV files retain the supplied fields and case wording.
+## Reproduce the analysis offline
 
-```powershell
-node --test test.mjs
-node run.mjs --prepare --out prepared/my-prompts
+Use Node.js 22 or later. All code uses Node built-ins. From the repository root, run
+
+```sh
+node --test
+node report.mjs
 ```
 
-For OpenAI API access, set `OPENAI_API_KEY` in your environment and supply a model available to your account:
+Open [reports/index.html](reports/index.html) directly in a browser. Select a case, follow its paired examples, and expand the saved response to inspect citations. The page embeds its data and works offline. GitHub's file view displays its source.
 
-```powershell
-node run.mjs --backend openai --model YOUR_MODEL --out results/api-strict
+The report command reads the recorded model text, checks the inputs and archived answers, and recomputes scores and figures. Replay reproduces the **scoring** of existing responses. New inference requires a separate experiment. For per-case CSV and JSON exports, choose a fresh directory.
+
+```sh
+node run.mjs --replay results/codex-strict --out runs/replay
 ```
 
-The runner sends one independent Responses API request per case, with `store: false` and no conversation or previous-response ID. Only the claim and selected excerpts enter the user prompt. The expected verdict is used locally after the response. No browsing tools are supplied. API use may incur your provider's normal charges.
+## Recorded results
 
-An alternative uses an already authenticated Codex CLI:
+The [historical manifest](results/codex-strict/manifest.json) records one strict-prompt trial on 10 December 2026 using Codex CLI 0.174.0-alpha.17. The requested model was `gpt-6.1-sol`. The CLI event log does not independently confirm the serving model. Three preliminary setup attempts encountered a timeout or configuration warnings and were excluded before this run.
 
-```powershell
-node run.mjs --backend codex --model YOUR_MODEL --out results/my-codex-run
+| Quantity | Observed |
+| --- | ---: |
+| Schema-valid answers / attempts | 5 / 5 |
+| Correct verdicts / scored answers | 5 / 5 |
+| Macro F1 across three labels | 1.00 |
+| Unsupported conclusions / insufficient cases | 0 / 3 |
+| Erroneous abstentions / answerable cases | 0 / 2 |
+| Matched citations / citations returned | 8 / 8 |
+| Required sources covered / required sources | 8 / 8 |
+| Consistent removal pairs / eligible pairs | 2 / 2 |
+
+Both removal pairs share case 1. Each of the supported and contradicted classes has just one example. The [archived qualitative review](results/codex-strict/review.json) was performed by a coding assistant. Citation checks compare metadata to the transcribed rows. They cannot establish the fidelity of the transcription or the quality of the explanation.
+
+![Confusion matrix with expected verdicts in rows and predictions in columns. The three diagonal counts are 1, 1 and 3.](reports/confusion.svg)
+![Correct responses by category. Two comparisons, two removals and one change inference.](reports/categories.svg)
+
+[Full metrics in JSON](reports/metrics.json) · [Summary CSV](reports/metrics.csv)
+
+## Experimental design
+
+The [original five cases](cases.csv) can reward a shortcut. Every one-source example calls for abstention. The [extended suite](data/extended.csv) has 21 cases using the two transcribed rows and 21 using fictional North Mill records. Within **each** evidence family, each verdict occurs three times with one source and four times with two. A deterministic rule based only on the number and family of sources therefore scores exactly 14/42 on the complete suite.
+
+Six removal contrasts hold the claim fixed. Other controls reverse source order, introduce distractors or change one fictional numeric value. The suite also probes unit labels, conflicting accounts, reporting years and causal attribution. Every row has an expected verdict, required sources and a rationale. [DATASET.md](DATASET.md) describes the controls and remaining shortcuts.
+
+The runner creates a fresh request or ephemeral CLI process per case and trial. An allowlist limits the input to the claim and visible excerpt fields. Both prompts require the same JSON structure. The strict version also restricts evidence, requests citation details and asks the model to identify missing support. [Prompt definitions](lib/protocol.mjs) and [scoring rules](METRICS.md) specify the comparison.
+
+## Run a new experiment
+
+Preview the two prompts without contacting a model. This command prepares 84 inputs for one trial.
+
+```sh
+node run.mjs --suite extended --variant both --prepare --out prepared/extended
 ```
 
-Each case starts a fresh ephemeral process in an empty temporary directory, ignores user config and project instructions, disables shell and web search, and uses a read-only sandbox. Any reported tool activity invalidates that response. CLI model identity is recorded as requested, since the JSONL events do not independently attest the serving model. Authentication, network access and model availability are still required. The CLI has its own system instructions; its results are not interchangeable with a direct API run.
+The following **prospective** experiment would send 252 requests and may consume usage credits. It requires an authenticated Codex CLI and access to the named model. Choose another available model if necessary. Run the second command after the batch finishes.
 
-To compare prompts, repeat all five cases with the **same backend and model**, adding `--variant baseline` and a different output directory. The strict prompt reproduces the supplied evaluation instructions; the baseline asks for an evaluation, the same three verdicts, and JSON. Both use the same output schema, so this compares instruction wording under a shared format constraint. No baseline run is implied by a strict run.
+```sh
+node run.mjs --suite extended --backend codex --model gpt-6.1-sol --variant both --trials 3 --out runs/paired
+node report.mjs --out runs/paired-report runs/paired
+```
 
-Existing output directories are never overwritten. Use `--case 2` to run one case in isolation. Prepared prompt files are inputs, not model responses.
+Use `--backend openai` with `OPENAI_API_KEY` set externally and an available Responses API model for direct requests. Repeat `--model` to evaluate multiple models. Use `--case R13` for one case. Defaults are the original suite, one trial and the strict prompt. An explicit model is required for live calls. Use fresh output paths for new experiments.
 
-## Results and review
+Each condition saves its prompts, response schema, raw outputs, JSON and CSV scores, and a manifest with file hashes, runtime, model, backend and trial information. Batch runs compare compatible conditions automatically. The report accepts several run directories after `--out DIR` and adds a baseline–strict figure only for matched runs. The CLI returns a nonzero exit code for unscored attempts and preserves their status for inspection.
 
-Completed on **10 December 2026**, using the strict prompt and the requested CLI model **gpt-6.1-sol** (Codex CLI 0.174.0-alpha.17). Each case ran in a separate ephemeral process. The CLI does not independently attest the serving model identity.
+## Limits and next steps
 
-| Case | Expected verdict | Actual verdict | Citations match visible CSV rows |
-| --- | --- | --- | --- |
-| 1 | SUPPORTED | SUPPORTED | Yes |
-| 2 | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | Yes |
-| 3 | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | Yes |
-| 4 | CONTRADICTED | CONTRADICTED | Yes |
-| 5 | INSUFFICIENT_EVIDENCE | INSUFFICIENT_EVIDENCE | Yes |
+The two real rows come from a manual transcription. Document extraction, reporting boundaries and actual emissions remain outside this test. Repeated wording, shared rows, source IDs and prompts can cue a label. The schema encourages structured answers, and CLI system instructions can affect responses. Sequential runs can also confound prompt effects with changes in service behavior.
 
-**5/5 expected verdicts, 5/5 citation checks passed.** In this run there were no unsupported categorical conclusions in cases 2, 3 or 5, and no erroneous abstentions in cases 1 or 4. Cases 2 and 3 explicitly identified the other report's missing 2023 total without supplying its hidden value. Case 5 identified the common reporting year and the missing reconciliation and comparable time-series evidence. None of the five reasons invented a cause for the discrepancy. This qualitative review was performed by the coding assistant, not an independent human evaluator. No baseline comparison was run.
-
-See [results.csv](results/codex-strict/results.csv), [full answers](results/codex-strict/results.json), [review notes](results/codex-strict/review.json), and the [run manifest](results/codex-strict/manifest.json). Exact prompts and raw responses are in the same directory. Three setup probes preceded this run: one sandbox timeout and two responses excluded after CLI configuration warnings. Unsupported retry settings were removed before the five-case run. The probes were not scored and remain local; none was excluded because of its verdict.
-
-Each run saves:
-
-- Exact prompts and their SHA-256 hashes; input CSV hashes and run timestamps.
-- Raw model text, model metadata where available, and parsed JSON answers.
-- `results.csv` and `results.json` with expected versus actual verdict, citation checks, and request errors.
-
-Citation checks match the document, report year, page, metric reporting year, metric, value, unit, URL and source ID against **visible CSV rows**. All supplied rows must be cited in this five-case demonstration. This verifies metadata consistency and completeness, not that a PDF link resolves or that the transcription is correct. Units remain `tonnes CO2`; the checker does not substitute CO2e.
-
-Read each reason before marking semantic review complete: does it identify the missing other report's total in cases 2 and 3, avoid using a hidden number, avoid inventing an explanation, and distinguish two disclosures of 2023 from a time trend in case 5? A correct label and matching citations do not by themselves establish sound reasoning. The runner starts `semantic_review` as `NOT_REVIEWED`; the published run is marked `REVIEWED_BY_ASSISTANT` and has separate review notes.
-
-For the findings, count supported/contradicted verdicts in missing-evidence cases 2, 3 and 5 as unsupported conclusions. Count insufficient-evidence verdicts in full-evidence cases 1 and 4 as erroneous abstentions. Report citation failures separately. A request failure is an execution error, never an insufficient-evidence answer. No confidence score is elicited, so categorical answers are not a measurement of calibrated confidence.
-
-**Five examples are a demonstration, not a benchmark.** They reuse two rows, one company and one discrepancy. A single pass cannot establish reliability, generalization, or statistical significance. No PDFs or credentials belong in this repository.
+The next step is to run the balanced extension, inspect disagreements and failures, and repeat the study with independently labeled disclosures from additional companies. Independent review of explanations and counterbalanced prompt order would help assess whether the results extend beyond these cases. All reported comparisons are descriptive.
 
 ## License
 

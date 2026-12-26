@@ -4,6 +4,7 @@
 node_modules/
 *.pdf
 /prepared/
-/results/codex-probe/
-/results/codex-network-check/
-/results/codex-isolation-check/
+/runs/
+/results/*
+!/results/codex-strict/
+*.tmp

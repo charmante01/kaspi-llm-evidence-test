@@ -3,14 +3,15 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Five-case paired-evidence demonstration testing whether an LLM detects missing disclosure evidence for Kaspi.kz Scope 1 and 2 emissions.",
+  "description": "Paired evidence removal, citation validation and offline replay for LLM claim verification.",
   "license": "MIT",
   "engines": {
     "node": ">=22.0.0"
   },
   "scripts": {
-    "test": "node --test test.mjs",
-    "check": "node --check run.mjs && node --check test.mjs",
-    "prepare-prompts": "node run.mjs --prepare"
+    "test": "node --test",
+    "check": "node --check run.mjs && node --check report.mjs && node --check test.mjs",
+    "prepare-prompts": "node run.mjs --prepare",
+    "report": "node report.mjs"
   }
 }

@@ -1,0 +1,159 @@
+[
+  {
+    "id": "1 · codex / gpt-6.1-sol / strict",
+    "suite": "original",
+    "variant": "strict",
+    "model": "gpt-6.1-sol",
+    "actual_model": "gpt-6.1-sol",
+    "backend": "codex",
+    "trials": 1,
+    "dataset_sha256": "81fcba0dbdf84c7dda4236eba85848c0c4f9c20c4c309339d0bd194c22e48d77",
+    "source_manifest_sha256": "5a997525c061caf8b7897a97bc90fdba889ff5c4082cd3606617e7b88d6090a3",
+    "metrics": {
+      "attempted": 5,
+      "statuses": {
+        "COMPLETED": 5,
+        "ERROR": 0,
+        "INVALID_JSON": 0,
+        "INVALID_SCHEMA": 0
+      },
+      "scored": 5,
+      "coverage": 1,
+      "correct": 5,
+      "accuracy": 1,
+      "macro_f1": 1,
+      "labels": [
+        "SUPPORTED",
+        "CONTRADICTED",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "classes": [
+        {
+          "label": "SUPPORTED",
+          "support": 1,
+          "predicted": 1,
+          "tp": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "CONTRADICTED",
+          "support": 1,
+          "predicted": 1,
+          "tp": 1,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "INSUFFICIENT_EVIDENCE",
+          "support": 3,
+          "predicted": 3,
+          "tp": 3,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "unsupported": 0,
+      "insufficient_cases": 3,
+      "unsupported_conclusion_rate": 0,
+      "erroneous_abstentions": 0,
+      "answerable_cases": 2,
+      "erroneous_abstention_rate": 0,
+      "citations": 8,
+      "grounded": 8,
+      "citation_correctness": 1,
+      "required": 8,
+      "covered": 8,
+      "citation_completeness": 1,
+      "fully_cited_cases": 5,
+      "removal": {
+        "planned": 2,
+        "eligible": 2,
+        "consistent": 2,
+        "rate": 1,
+        "pairs": [
+          {
+            "trial": 1,
+            "full": "1",
+            "reduced": "2",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "1",
+            "reduced": "3",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          }
+        ]
+      },
+      "matched_controls": [],
+      "by_category": [
+        {
+          "name": "comparison",
+          "attempted": 2,
+          "scored": 2,
+          "correct": 2,
+          "accuracy": 1
+        },
+        {
+          "name": "evidence_removal",
+          "attempted": 2,
+          "scored": 2,
+          "correct": 2,
+          "accuracy": 1
+        },
+        {
+          "name": "change_inference",
+          "attempted": 1,
+          "scored": 1,
+          "correct": 1,
+          "accuracy": 1
+        }
+      ],
+      "by_provenance": [
+        {
+          "name": "transcribed",
+          "attempted": 5,
+          "scored": 5,
+          "correct": 5,
+          "accuracy": 1
+        }
+      ],
+      "by_trial": [
+        {
+          "name": "1",
+          "attempted": 5,
+          "scored": 5,
+          "correct": 5,
+          "accuracy": 1
+        }
+      ]
+    }
+  }
+]

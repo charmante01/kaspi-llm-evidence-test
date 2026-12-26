@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 221" width="780" height="221" role="img" aria-labelledby="title desc">
+<title id="title">Verdicts after removing one source</title>
+<desc id="desc">2 / 2 eligible pairs consistent  ·  2 planned  ·  Pairs can share a full case</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="35" font-size="23" font-weight="700" fill="#163349" text-anchor="start">Verdicts after removing one source</text>
+<text x="28" y="61" font-size="15" font-weight="400" fill="#496173" text-anchor="start">2 / 2 eligible pairs consistent  ·  2 planned  ·  Pairs can share a full case</text>
+<text x="28" y="105" font-size="17" font-weight="700" fill="#163349" text-anchor="start">1 → 2</text>
+<text x="155" y="105" font-size="16" font-weight="500" fill="#496173" text-anchor="start">A + B → B</text>
+<text x="310" y="105" font-size="17" font-weight="500" fill="#163349" text-anchor="start">Supported → Insufficient</text>
+<text x="750" y="105" font-size="16" font-weight="700" fill="#08685e" text-anchor="end">Consistent</text>
+<rect x="28" y="122" width="722" height="1" rx="3" fill="#e8eff2"/>
+<text x="28" y="163" font-size="17" font-weight="700" fill="#163349" text-anchor="start">1 → 3</text>
+<text x="155" y="163" font-size="16" font-weight="500" fill="#496173" text-anchor="start">A + B → A</text>
+<text x="310" y="163" font-size="17" font-weight="500" fill="#163349" text-anchor="start">Supported → Insufficient</text>
+<text x="750" y="163" font-size="16" font-weight="700" fill="#08685e" text-anchor="end">Consistent</text>
+<rect x="28" y="180" width="722" height="1" rx="3" fill="#e8eff2"/>
+</g>
+</svg>
