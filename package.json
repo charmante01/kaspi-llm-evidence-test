@@ -1,0 +1,16 @@
+{
+  "name": "kaspi-llm-evidence-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Five-case paired-evidence demonstration testing whether an LLM detects missing disclosure evidence for Kaspi.kz Scope 1 and 2 emissions.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "check": "node --check run.mjs && node --check test.mjs",
+    "prepare-prompts": "node run.mjs --prepare"
+  }
+}

@@ -83,3 +83,7 @@ Read each reason before marking semantic review complete: does it identify the m
 For the findings, count supported/contradicted verdicts in missing-evidence cases 2, 3 and 5 as unsupported conclusions. Count insufficient-evidence verdicts in full-evidence cases 1 and 4 as erroneous abstentions. Report citation failures separately. A request failure is an execution error, never an insufficient-evidence answer. No confidence score is elicited, so categorical answers are not a measurement of calibrated confidence.
 
 **Five examples are a demonstration, not a benchmark.** They reuse two rows, one company and one discrepancy. A single pass cannot establish reliability, generalization, or statistical significance. No PDFs or credentials belong in this repository.
+
+## License
+
+[MIT](LICENSE)
