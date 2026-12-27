@@ -35,7 +35,7 @@ A claim about what documents **say** can be decidable when the underlying fact r
 
 ## Extended design
 
-[The 42 manually specified cases](data/extended.csv) have no recorded evaluations yet. R denotes transcribed evidence and S denotes synthetic evidence. The IDs, verdicts, rationales, categories, required citations and pairing fields are evaluator-only. `visible_source_ids` gives presentation order. `required` lists the internal source keys needed to ground the answer. `anchor` points to the reference condition and `contrast` names the change. Blank pairing fields designate standalone or reference rows.
+[The 42 manually specified cases](data/extended.csv) were evaluated with [two prompts](results/extended/). R denotes transcribed evidence and S denotes synthetic evidence. The case IDs, verdicts, rationales, categories, required citations and pairing fields are evaluator-only. `visible_source_ids` gives presentation order. `required` lists the internal source keys needed to ground the answer. `anchor` points to the reference condition and `contrast` names the change. Blank pairing fields designate standalone or reference rows.
 
 | Evidence family | Rows visible | Supported | Contradicted | Insufficient |
 | --- | ---: | ---: | ---: | ---: |

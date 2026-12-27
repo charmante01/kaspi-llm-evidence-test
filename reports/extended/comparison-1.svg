@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 198" width="780" height="198" role="img" aria-labelledby="title desc">
+<title id="title">Baseline and strict prompt accuracy</title>
+<desc id="desc">Matched valid case–trials  ·  126 of 126 eligible  ·  Same model and backend</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="35" font-size="23" font-weight="700" fill="#163349" text-anchor="start">Baseline and strict prompt accuracy</text>
+<text x="28" y="61" font-size="15" font-weight="400" fill="#496173" text-anchor="start">Matched valid case–trials  ·  126 of 126 eligible  ·  Same model and backend</text>
+<text x="28" y="108" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Baseline</text>
+<rect x="260" y="95" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="95" width="315" height="14" rx="3" fill="#496173"/>
+<text x="663" y="108" font-size="16" font-weight="500" fill="#496173" text-anchor="end">126 / 126</text>
+<text x="750" y="108" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="156" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Strict</text>
+<rect x="260" y="143" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="143" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="156" font-size="16" font-weight="500" fill="#496173" text-anchor="end">126 / 126</text>
+<text x="750" y="156" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+</g>
+</svg>

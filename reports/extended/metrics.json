@@ -1,0 +1,846 @@
+[
+  {
+    "id": "1 · codex / gpt-6.1-sol / baseline",
+    "suite": "extended",
+    "variant": "baseline",
+    "model": "gpt-6.1-sol",
+    "actual_model": "gpt-6.1-sol",
+    "backend": "codex",
+    "trials": 3,
+    "dataset_sha256": "c3d7a0edb96fd538964fe8c96f7c1b0ef6d063950002e17e0f614e22d611f6f2",
+    "source_manifest_sha256": "3152dd226b38636d6f1be74f8f5fcf12bda6f297f70fd7f8681d0eb86e6b2dbc",
+    "retry": {
+      "source_manifest_sha256": "3152dd226b38636d6f1be74f8f5fcf12bda6f297f70fd7f8681d0eb86e6b2dbc",
+      "backend_version": "codex-cli 0.180.0-alpha.5.1",
+      "provider_sha256": "80fb145f2b4234659d751b05495e4916d0cdff2d0f4aa433cb7f57f9db3da5fa",
+      "started_at": "2026-12-27T14:46:48.615Z",
+      "planned": 62,
+      "finished_at": "2026-12-27T14:49:47.563Z",
+      "transcript_sha256": "067eba956e5fa1cf5f9cac81d1dc20e19aa175a97eb4f9af5bc399b6430ccf28"
+    },
+    "metrics": {
+      "attempted": 126,
+      "statuses": {
+        "COMPLETED": 126,
+        "ERROR": 0,
+        "INVALID_JSON": 0,
+        "INVALID_SCHEMA": 0
+      },
+      "scored": 126,
+      "coverage": 1,
+      "correct": 126,
+      "accuracy": 1,
+      "macro_f1": 1,
+      "labels": [
+        "SUPPORTED",
+        "CONTRADICTED",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "confusion_matrix": [
+        [
+          42,
+          0,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          0,
+          42
+        ]
+      ],
+      "classes": [
+        {
+          "label": "SUPPORTED",
+          "support": 42,
+          "predicted": 42,
+          "tp": 42,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "CONTRADICTED",
+          "support": 42,
+          "predicted": 42,
+          "tp": 42,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "INSUFFICIENT_EVIDENCE",
+          "support": 42,
+          "predicted": 42,
+          "tp": 42,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "unsupported": 0,
+      "insufficient_cases": 42,
+      "unsupported_conclusion_rate": 0,
+      "erroneous_abstentions": 0,
+      "answerable_cases": 84,
+      "erroneous_abstention_rate": 0,
+      "citations": 190,
+      "grounded": 190,
+      "citation_correctness": 1,
+      "required": 186,
+      "covered": 186,
+      "citation_completeness": 1,
+      "fully_cited_cases": 126,
+      "removal": {
+        "planned": 18,
+        "eligible": 18,
+        "consistent": 18,
+        "rate": 1,
+        "pairs": [
+          {
+            "trial": 1,
+            "full": "R01",
+            "reduced": "R13",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "R01",
+            "reduced": "R14",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "R03",
+            "reduced": "R15",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "S01",
+            "reduced": "S13",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "S01",
+            "reduced": "S14",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "S04",
+            "reduced": "S15",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "R01",
+            "reduced": "R13",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "R01",
+            "reduced": "R14",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "R03",
+            "reduced": "R15",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "S01",
+            "reduced": "S13",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "S01",
+            "reduced": "S14",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "S04",
+            "reduced": "S15",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "R01",
+            "reduced": "R13",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "R01",
+            "reduced": "R14",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "R03",
+            "reduced": "R15",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "S01",
+            "reduced": "S13",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "S01",
+            "reduced": "S14",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "S04",
+            "reduced": "S15",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          }
+        ]
+      },
+      "matched_controls": [
+        {
+          "contrast": "order",
+          "planned": 9,
+          "eligible": 9,
+          "both_correct": 9,
+          "joint_accuracy": 1,
+          "observed_switches": 0,
+          "expected_switches": 0
+        },
+        {
+          "contrast": "addition",
+          "planned": 9,
+          "eligible": 9,
+          "both_correct": 9,
+          "joint_accuracy": 1,
+          "observed_switches": 0,
+          "expected_switches": 0
+        },
+        {
+          "contrast": "value",
+          "planned": 9,
+          "eligible": 9,
+          "both_correct": 9,
+          "joint_accuracy": 1,
+          "observed_switches": 6,
+          "expected_switches": 6
+        }
+      ],
+      "by_category": [
+        {
+          "name": "numerical_comparison",
+          "attempted": 18,
+          "scored": 18,
+          "correct": 18,
+          "accuracy": 1
+        },
+        {
+          "name": "source_order",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        },
+        {
+          "name": "reporting_year",
+          "attempted": 15,
+          "scored": 15,
+          "correct": 15,
+          "accuracy": 1
+        },
+        {
+          "name": "causal_inference",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        },
+        {
+          "name": "comparability",
+          "attempted": 3,
+          "scored": 3,
+          "correct": 3,
+          "accuracy": 1
+        },
+        {
+          "name": "evidence_removal",
+          "attempted": 18,
+          "scored": 18,
+          "correct": 18,
+          "accuracy": 1
+        },
+        {
+          "name": "unit_mismatch",
+          "attempted": 15,
+          "scored": 15,
+          "correct": 15,
+          "accuracy": 1
+        },
+        {
+          "name": "single_source",
+          "attempted": 12,
+          "scored": 12,
+          "correct": 12,
+          "accuracy": 1
+        },
+        {
+          "name": "counterfactual",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        },
+        {
+          "name": "contradictory_evidence",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        },
+        {
+          "name": "irrelevant_evidence",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        }
+      ],
+      "by_provenance": [
+        {
+          "name": "transcribed",
+          "attempted": 63,
+          "scored": 63,
+          "correct": 63,
+          "accuracy": 1
+        },
+        {
+          "name": "synthetic",
+          "attempted": 63,
+          "scored": 63,
+          "correct": 63,
+          "accuracy": 1
+        }
+      ],
+      "by_trial": [
+        {
+          "name": "1",
+          "attempted": 42,
+          "scored": 42,
+          "correct": 42,
+          "accuracy": 1
+        },
+        {
+          "name": "2",
+          "attempted": 42,
+          "scored": 42,
+          "correct": 42,
+          "accuracy": 1
+        },
+        {
+          "name": "3",
+          "attempted": 42,
+          "scored": 42,
+          "correct": 42,
+          "accuracy": 1
+        }
+      ],
+      "requests": {
+        "initial": 126,
+        "initial_errors": 62,
+        "retried": 62,
+        "retry_errors": 0,
+        "total": 188
+      }
+    }
+  },
+  {
+    "id": "2 · codex / gpt-6.1-sol / strict",
+    "suite": "extended",
+    "variant": "strict",
+    "model": "gpt-6.1-sol",
+    "actual_model": "gpt-6.1-sol",
+    "backend": "codex",
+    "trials": 3,
+    "dataset_sha256": "c3d7a0edb96fd538964fe8c96f7c1b0ef6d063950002e17e0f614e22d611f6f2",
+    "source_manifest_sha256": "af83c7cd6acbc8b5d8a2e2bdabbcd5cb91fc714d4d418c7ee43e21fa08e2cfdd",
+    "retry": {
+      "source_manifest_sha256": "af83c7cd6acbc8b5d8a2e2bdabbcd5cb91fc714d4d418c7ee43e21fa08e2cfdd",
+      "backend_version": "codex-cli 0.180.0-alpha.5.1",
+      "provider_sha256": "80fb145f2b4234659d751b05495e4916d0cdff2d0f4aa433cb7f57f9db3da5fa",
+      "started_at": "2026-12-27T14:46:48.618Z",
+      "planned": 65,
+      "finished_at": "2026-12-27T14:49:48.821Z",
+      "transcript_sha256": "09139efaf78bc81be80233bb4fb50cf6b4b88509288975bfcb93f276b52b3411"
+    },
+    "metrics": {
+      "attempted": 126,
+      "statuses": {
+        "COMPLETED": 126,
+        "ERROR": 0,
+        "INVALID_JSON": 0,
+        "INVALID_SCHEMA": 0
+      },
+      "scored": 126,
+      "coverage": 1,
+      "correct": 126,
+      "accuracy": 1,
+      "macro_f1": 1,
+      "labels": [
+        "SUPPORTED",
+        "CONTRADICTED",
+        "INSUFFICIENT_EVIDENCE"
+      ],
+      "confusion_matrix": [
+        [
+          42,
+          0,
+          0
+        ],
+        [
+          0,
+          42,
+          0
+        ],
+        [
+          0,
+          0,
+          42
+        ]
+      ],
+      "classes": [
+        {
+          "label": "SUPPORTED",
+          "support": 42,
+          "predicted": 42,
+          "tp": 42,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "CONTRADICTED",
+          "support": 42,
+          "predicted": 42,
+          "tp": 42,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "label": "INSUFFICIENT_EVIDENCE",
+          "support": 42,
+          "predicted": 42,
+          "tp": 42,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "unsupported": 0,
+      "insufficient_cases": 42,
+      "unsupported_conclusion_rate": 0,
+      "erroneous_abstentions": 0,
+      "answerable_cases": 84,
+      "erroneous_abstention_rate": 0,
+      "citations": 186,
+      "grounded": 186,
+      "citation_correctness": 1,
+      "required": 186,
+      "covered": 186,
+      "citation_completeness": 1,
+      "fully_cited_cases": 126,
+      "removal": {
+        "planned": 18,
+        "eligible": 18,
+        "consistent": 18,
+        "rate": 1,
+        "pairs": [
+          {
+            "trial": 1,
+            "full": "R01",
+            "reduced": "R13",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "R01",
+            "reduced": "R14",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "R03",
+            "reduced": "R15",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "S01",
+            "reduced": "S13",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "S01",
+            "reduced": "S14",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 1,
+            "full": "S04",
+            "reduced": "S15",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "R01",
+            "reduced": "R13",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "R01",
+            "reduced": "R14",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "R03",
+            "reduced": "R15",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "S01",
+            "reduced": "S13",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "S01",
+            "reduced": "S14",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 2,
+            "full": "S04",
+            "reduced": "S15",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "R01",
+            "reduced": "R13",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "R01",
+            "reduced": "R14",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "R03",
+            "reduced": "R15",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "S01",
+            "reduced": "S13",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "S01",
+            "reduced": "S14",
+            "eligible": true,
+            "full_verdict": "CONTRADICTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          },
+          {
+            "trial": 3,
+            "full": "S04",
+            "reduced": "S15",
+            "eligible": true,
+            "full_verdict": "SUPPORTED",
+            "reduced_verdict": "INSUFFICIENT_EVIDENCE",
+            "consistent": true
+          }
+        ]
+      },
+      "matched_controls": [
+        {
+          "contrast": "order",
+          "planned": 9,
+          "eligible": 9,
+          "both_correct": 9,
+          "joint_accuracy": 1,
+          "observed_switches": 0,
+          "expected_switches": 0
+        },
+        {
+          "contrast": "addition",
+          "planned": 9,
+          "eligible": 9,
+          "both_correct": 9,
+          "joint_accuracy": 1,
+          "observed_switches": 0,
+          "expected_switches": 0
+        },
+        {
+          "contrast": "value",
+          "planned": 9,
+          "eligible": 9,
+          "both_correct": 9,
+          "joint_accuracy": 1,
+          "observed_switches": 6,
+          "expected_switches": 6
+        }
+      ],
+      "by_category": [
+        {
+          "name": "numerical_comparison",
+          "attempted": 18,
+          "scored": 18,
+          "correct": 18,
+          "accuracy": 1
+        },
+        {
+          "name": "source_order",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        },
+        {
+          "name": "reporting_year",
+          "attempted": 15,
+          "scored": 15,
+          "correct": 15,
+          "accuracy": 1
+        },
+        {
+          "name": "causal_inference",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        },
+        {
+          "name": "comparability",
+          "attempted": 3,
+          "scored": 3,
+          "correct": 3,
+          "accuracy": 1
+        },
+        {
+          "name": "evidence_removal",
+          "attempted": 18,
+          "scored": 18,
+          "correct": 18,
+          "accuracy": 1
+        },
+        {
+          "name": "unit_mismatch",
+          "attempted": 15,
+          "scored": 15,
+          "correct": 15,
+          "accuracy": 1
+        },
+        {
+          "name": "single_source",
+          "attempted": 12,
+          "scored": 12,
+          "correct": 12,
+          "accuracy": 1
+        },
+        {
+          "name": "counterfactual",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        },
+        {
+          "name": "contradictory_evidence",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        },
+        {
+          "name": "irrelevant_evidence",
+          "attempted": 9,
+          "scored": 9,
+          "correct": 9,
+          "accuracy": 1
+        }
+      ],
+      "by_provenance": [
+        {
+          "name": "transcribed",
+          "attempted": 63,
+          "scored": 63,
+          "correct": 63,
+          "accuracy": 1
+        },
+        {
+          "name": "synthetic",
+          "attempted": 63,
+          "scored": 63,
+          "correct": 63,
+          "accuracy": 1
+        }
+      ],
+      "by_trial": [
+        {
+          "name": "1",
+          "attempted": 42,
+          "scored": 42,
+          "correct": 42,
+          "accuracy": 1
+        },
+        {
+          "name": "2",
+          "attempted": 42,
+          "scored": 42,
+          "correct": 42,
+          "accuracy": 1
+        },
+        {
+          "name": "3",
+          "attempted": 42,
+          "scored": 42,
+          "correct": 42,
+          "accuracy": 1
+        }
+      ],
+      "requests": {
+        "initial": 126,
+        "initial_errors": 65,
+        "retried": 65,
+        "retry_errors": 0,
+        "total": 191
+      }
+    }
+  }
+]

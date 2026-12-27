@@ -90,6 +90,7 @@ function show(r) {
   }
   const answer = r.answer;
   add(box,'h3','Model response');
+  if (r.initial_error) add(box,'small','Retried after the first call failed (' + r.initial_error + ').');
   add(box,'p',r.schema_valid ? answer.reason : r.error || r.raw_text || JSON.stringify(answer));
   add(box,'h3','Citation checks');
   add(box,'p',r.schema_valid ? `${r.correct_count}/${r.citation_count} citations matched · ${r.covered_count}/${r.required_count} required sources covered` : 'Unavailable for unscored responses');
@@ -118,8 +119,9 @@ function refresh(preferred) {
 function updateRun() {
   const m = selected().metrics;
   $('stats').replaceChildren();
+  const recovery = m.requests ? [[m.requests.retried,'requests retried']] : [];
   for (const [n,k] of [[m.correct+'/'+m.scored,'correct'],[m.scored+'/'+m.attempted,'scored'],
-       [m.grounded+'/'+m.citations,'citations matched'],[m.removal.consistent+'/'+m.removal.eligible,'removal pairs consistent']]) {
+       [m.grounded+'/'+m.citations,'citations matched'],[m.removal.consistent+'/'+m.removal.eligible,'removal pairs consistent'],...recovery]) {
     const line = add($('stats'),'span');
     add(line,'b',n);
     line.append(k);

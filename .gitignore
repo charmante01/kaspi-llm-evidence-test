@@ -7,4 +7,5 @@ node_modules/
 /runs/
 /results/*
 !/results/codex-strict/
+!/results/extended/
 *.tmp

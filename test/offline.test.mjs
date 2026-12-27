@@ -9,6 +9,8 @@ import { replay, conduct, protectArchive } from '../lib/experiment.mjs';
 import { parseArgs } from '../run.mjs';
 import { generate } from '../report.mjs';
 import { parseCSV } from '../lib/csv.mjs';
+import { archiveBatch } from '../archive.mjs';
+import { retryFailed } from '../retry.mjs';
 
 const archive = join(ROOT,'results/codex-strict');
 async function workspace(t) {
@@ -78,6 +80,15 @@ test('offline fixtures exercise two models, prompt comparisons, repeated trials 
   assert.equal(runs.length,4);
   const replayed = await replay([out]);
   assert.deepEqual(replayed.map(r=>r.records),runs.map(r=>r.records));
+  const packed = join(root,'packed');
+  await archiveBatch(out,packed);
+  assert.deepEqual(await replay([packed]),replayed);
+  const log = join(packed,'model-1-strict','transcript.jsonl');
+  const original = await readText(log);
+  await writeFile(log,original.replace('Offline fixture','Altered fixture'));
+  await assert.rejects(replay([packed]),/raw hash/);
+  await writeFile(log,original.split('\n').slice(1).join('\n'));
+  await assert.rejects(replay([packed]),/transcript length/);
   const pairs = await readJSON(join(out,'comparisons.json'));
   assert.equal(pairs.filter(p=>p.compatible).length,4);
   assert.equal(pairs.filter(p=>p.factor==='prompt').length,2);
@@ -91,6 +102,45 @@ test('offline fixtures exercise two models, prompt comparisons, repeated trials 
   const path = join(out,'model-1-strict','trial-2.case-S09.raw.json');
   await appendFile(path,' ');
   await assert.rejects(replay([out]),/raw hash/);
+});
+test('recovery preserves every returned answer, including invalid JSON, and verifies retry provenance', async t => {
+  const root = await workspace(t), out = join(root,'first'), recovery = join(root,'retry');
+  const opts = parseArgs(['--backend','codex','--model','fixture','--variant','both','--jobs','2','--out',out]);
+  const previous = process.env.CODEX_BINARY;
+  process.env.CODEX_BINARY = process.execPath; // version probe only. No model process.
+  try {
+    await conduct(opts,async (prompt,model) => {
+      const rows = JSON.parse(prompt.split('Excerpts:\n')[1]);
+      if (rows.length === 1 && rows[0].source_id === 'B') throw new Error('CLI failed or timed out');
+      return { actual_model:model, text:'{' };
+    });
+  } finally {
+    if (previous === undefined) delete process.env.CODEX_BINARY;
+    else process.env.CODEX_BINARY = previous;
+  }
+  let calls = 0;
+  await retryFailed(out,recovery,async (prompt,model) => {
+    calls++;
+    return {actual_model:model,text:JSON.stringify({verdict:'SUPPORTED',citations:[],reason:'fixture'})};
+  });
+  assert.equal(calls,2);
+  const dest = join(root,'combined');
+  await archiveBatch(out,dest,recovery);
+  for (const run of await replay([dest])) {
+    assert.deepEqual(run.metrics.requests,{initial:5,initial_errors:1,retried:1,retry_errors:0,total:6});
+    assert.equal(run.metrics.statuses.INVALID_JSON,4);
+    assert.equal(run.metrics.correct,0);
+    assert.equal(run.records[1].initial_error,'CLI failed or timed out');
+    assert.equal(run.records[1].actual_verdict,'SUPPORTED');
+  }
+  assert.equal((await replay([out]))[0].metrics.statuses.ERROR,1);
+  const dir = join(dest,'model-1-strict'), log = join(dir,'retry.jsonl');
+  const altered = (await readText(log)).replace('case-2','case-1');
+  await writeFile(log,altered);
+  await assert.rejects(replay([dest]),/retry provenance/);
+  const meta = join(dir,'retry.json');
+  await writeFile(meta,JSON.stringify({...await readJSON(meta),transcript_sha256:sha256(altered)}));
+  await assert.rejects(replay([dest]),/retry slot or prompt/);
 });
 test('failed and malformed requests survive replay as distinct events, with secrets excluded', async t => {
   const out = join(await workspace(t),'errors');

@@ -1,6 +1,12 @@
 # Scoring and denominators
 
-The observation is one case in one trial of a fixed model, backend and prompt condition. Let **T** be the number of attempts and **N** the number of schema-valid predictions. Every ratio with a zero denominator is undefined (JSON `null`, empty CSV field or “n/a”). The implementation is in [metrics.mjs](lib/metrics.mjs) and [protocol.mjs](lib/protocol.mjs).
+The observation is one case in one trial of a fixed model, backend and prompt condition. Let **T** be the number of planned case–trial observations (`attempted`) and **N** the number of schema-valid predictions. Every ratio with a zero denominator is undefined (JSON `null`, empty CSV field or “n/a”). The implementation is in [metrics.mjs](lib/metrics.mjs) and [protocol.mjs](lib/protocol.mjs).
+
+## Request failures and retries
+
+One observation can require two CLI calls. The first pass is preserved in each arm's `manifest.json` and `transcript.jsonl`. A separate [retry pass](retry.mjs) can repeat a failed CLI request once, in case order, with the same prompt. A returned answer, including invalid JSON or an incorrect verdict, is never replaced. The retry log and its metadata are stored in `retry.jsonl` and `retry.json`. [Replay](lib/experiment.mjs) verifies the original prompts and outputs, the retry log hash, the original manifest hash and the identity of every retried case and trial.
+
+The final status of a retried observation comes from its second call. The first error remains in `initial_error` in the scored CSV. The `requests` object counts calls separately. Total calls = T + retried. Failed calls = initial_errors + retry_errors. The completed, error and invalid counts in the final metrics refer to observations after recovery. A retry never increases T.
 
 ## Eligibility
 

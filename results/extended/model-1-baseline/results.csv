@@ -1,0 +1,127 @@
+case_id,trial,category,provenance,expected_verdict,actual_verdict,verdict_correct,json_valid,schema_valid,citations_correct,citations_complete,status,semantic_review,error,initial_error
+R01,1,numerical_comparison,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R02,1,source_order,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R03,1,numerical_comparison,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R04,1,source_order,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R05,1,numerical_comparison,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R06,1,numerical_comparison,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R07,1,reporting_year,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R08,1,reporting_year,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R09,1,causal_inference,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R10,1,causal_inference,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R11,1,comparability,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R12,1,reporting_year,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R13,1,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R14,1,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R15,1,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R16,1,reporting_year,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R17,1,reporting_year,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R18,1,unit_mismatch,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R19,1,unit_mismatch,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R20,1,single_source,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R21,1,single_source,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S01,1,numerical_comparison,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S02,1,counterfactual,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S03,1,counterfactual,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S04,1,numerical_comparison,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S05,1,contradictory_evidence,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S06,1,contradictory_evidence,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S07,1,contradictory_evidence,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S08,1,source_order,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S09,1,irrelevant_evidence,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S10,1,irrelevant_evidence,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S11,1,irrelevant_evidence,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S12,1,causal_inference,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S13,1,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S14,1,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S15,1,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S16,1,single_source,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S17,1,unit_mismatch,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S18,1,unit_mismatch,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S19,1,unit_mismatch,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S20,1,single_source,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S21,1,counterfactual,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R01,2,numerical_comparison,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R02,2,source_order,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R03,2,numerical_comparison,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R04,2,source_order,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R05,2,numerical_comparison,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R06,2,numerical_comparison,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R07,2,reporting_year,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R08,2,reporting_year,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R09,2,causal_inference,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R10,2,causal_inference,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R11,2,comparability,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R12,2,reporting_year,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R13,2,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R14,2,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R15,2,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R16,2,reporting_year,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R17,2,reporting_year,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R18,2,unit_mismatch,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R19,2,unit_mismatch,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R20,2,single_source,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+R21,2,single_source,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S01,2,numerical_comparison,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,
+S02,2,counterfactual,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S03,2,counterfactual,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S04,2,numerical_comparison,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S05,2,contradictory_evidence,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S06,2,contradictory_evidence,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S07,2,contradictory_evidence,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S08,2,source_order,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S09,2,irrelevant_evidence,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S10,2,irrelevant_evidence,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S11,2,irrelevant_evidence,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S12,2,causal_inference,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S13,2,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S14,2,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S15,2,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI usage limit
+S16,2,single_source,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S17,2,unit_mismatch,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S18,2,unit_mismatch,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S19,2,unit_mismatch,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S20,2,single_source,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S21,2,counterfactual,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R01,3,numerical_comparison,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R02,3,source_order,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R03,3,numerical_comparison,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R04,3,source_order,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R05,3,numerical_comparison,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R06,3,numerical_comparison,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R07,3,reporting_year,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R08,3,reporting_year,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R09,3,causal_inference,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R10,3,causal_inference,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R11,3,comparability,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R12,3,reporting_year,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI usage limit
+R13,3,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R14,3,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R15,3,evidence_removal,transcribed,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R16,3,reporting_year,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R17,3,reporting_year,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R18,3,unit_mismatch,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R19,3,unit_mismatch,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R20,3,single_source,transcribed,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+R21,3,single_source,transcribed,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S01,3,numerical_comparison,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S02,3,counterfactual,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S03,3,counterfactual,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S04,3,numerical_comparison,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S05,3,contradictory_evidence,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S06,3,contradictory_evidence,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S07,3,contradictory_evidence,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S08,3,source_order,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S09,3,irrelevant_evidence,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S10,3,irrelevant_evidence,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S11,3,irrelevant_evidence,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S12,3,causal_inference,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S13,3,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S14,3,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S15,3,evidence_removal,synthetic,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S16,3,single_source,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S17,3,unit_mismatch,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S18,3,unit_mismatch,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S19,3,unit_mismatch,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S20,3,single_source,synthetic,CONTRADICTED,CONTRADICTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out
+S21,3,counterfactual,synthetic,SUPPORTED,SUPPORTED,true,true,true,true,true,COMPLETED,NOT_REVIEWED,,CLI failed or timed out

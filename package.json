@@ -10,7 +10,7 @@
   },
   "scripts": {
     "test": "node --test",
-    "check": "node --check run.mjs && node --check report.mjs && node --check test.mjs",
+    "check": "node --check run.mjs && node --check report.mjs && node --check archive.mjs && node --check retry.mjs && node --check test.mjs",
     "prepare-prompts": "node run.mjs --prepare",
     "report": "node report.mjs"
   }

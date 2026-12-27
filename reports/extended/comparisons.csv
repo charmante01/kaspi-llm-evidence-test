@@ -1,0 +1,2 @@
+left,right,compatible,reason,factor,planned,paired,left_accuracy,right_accuracy,accuracy_delta,left_only_correct,right_only_correct
+1 · codex / gpt-6.1-sol / baseline,2 · codex / gpt-6.1-sol / strict,true,,prompt,126,126,1,1,0,0,0

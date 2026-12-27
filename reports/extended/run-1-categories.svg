@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 588" width="780" height="588" role="img" aria-labelledby="title desc">
+<title id="title">Accuracy by case category</title>
+<desc id="desc">Correct / valid responses  ·  Bar length shows accuracy on a 0–100% scale</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="35" font-size="23" font-weight="700" fill="#163349" text-anchor="start">Accuracy by case category</text>
+<text x="28" y="61" font-size="15" font-weight="400" fill="#496173" text-anchor="start">Correct / valid responses  ·  Bar length shows accuracy on a 0–100% scale</text>
+<text x="28" y="105" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Numerical comparison</text>
+<rect x="260" y="92" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="92" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="105" font-size="16" font-weight="500" fill="#496173" text-anchor="end">18 / 18</text>
+<text x="750" y="105" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="149" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Source order</text>
+<rect x="260" y="136" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="136" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="149" font-size="16" font-weight="500" fill="#496173" text-anchor="end">9 / 9</text>
+<text x="750" y="149" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="193" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Reporting year</text>
+<rect x="260" y="180" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="180" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="193" font-size="16" font-weight="500" fill="#496173" text-anchor="end">15 / 15</text>
+<text x="750" y="193" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="237" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Causal inference</text>
+<rect x="260" y="224" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="224" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="237" font-size="16" font-weight="500" fill="#496173" text-anchor="end">9 / 9</text>
+<text x="750" y="237" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="281" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Comparability</text>
+<rect x="260" y="268" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="268" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="281" font-size="16" font-weight="500" fill="#496173" text-anchor="end">3 / 3</text>
+<text x="750" y="281" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="325" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Evidence removal</text>
+<rect x="260" y="312" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="312" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="325" font-size="16" font-weight="500" fill="#496173" text-anchor="end">18 / 18</text>
+<text x="750" y="325" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="369" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Unit mismatch</text>
+<rect x="260" y="356" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="356" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="369" font-size="16" font-weight="500" fill="#496173" text-anchor="end">15 / 15</text>
+<text x="750" y="369" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="413" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Single source</text>
+<rect x="260" y="400" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="400" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="413" font-size="16" font-weight="500" fill="#496173" text-anchor="end">12 / 12</text>
+<text x="750" y="413" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="457" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Counterfactual</text>
+<rect x="260" y="444" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="444" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="457" font-size="16" font-weight="500" fill="#496173" text-anchor="end">9 / 9</text>
+<text x="750" y="457" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="501" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Contradictory evidence</text>
+<rect x="260" y="488" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="488" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="501" font-size="16" font-weight="500" fill="#496173" text-anchor="end">9 / 9</text>
+<text x="750" y="501" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+<text x="28" y="545" font-size="16" font-weight="500" fill="#163349" text-anchor="start">Irrelevant evidence</text>
+<rect x="260" y="532" width="315" height="14" rx="3" fill="#e8eff2"/>
+<rect x="260" y="532" width="315" height="14" rx="3" fill="#08685e"/>
+<text x="663" y="545" font-size="16" font-weight="500" fill="#496173" text-anchor="end">9 / 9</text>
+<text x="750" y="545" font-size="16" font-weight="700" fill="#163349" text-anchor="end">100%</text>
+</g>
+</svg>

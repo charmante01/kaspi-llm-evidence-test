@@ -1,0 +1,8 @@
+{
+  "storage": "jsonl-v1",
+  "directories": [
+    "model-1-baseline",
+    "model-1-strict"
+  ],
+  "retries": true
+}

@@ -1,0 +1,9 @@
+{
+  "source_manifest_sha256": "af83c7cd6acbc8b5d8a2e2bdabbcd5cb91fc714d4d418c7ee43e21fa08e2cfdd",
+  "backend_version": "codex-cli 0.180.0-alpha.5.1",
+  "provider_sha256": "80fb145f2b4234659d751b05495e4916d0cdff2d0f4aa433cb7f57f9db3da5fa",
+  "started_at": "2026-12-27T14:46:48.618Z",
+  "planned": 65,
+  "finished_at": "2026-12-27T14:49:48.821Z",
+  "transcript_sha256": "09139efaf78bc81be80233bb4fb50cf6b4b88509288975bfcb93f276b52b3411"
+}
